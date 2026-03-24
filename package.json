@@ -1,0 +1,12 @@
+{
+    "name": "com.viitorcloud.helper",
+    "version": "1.0.0",
+    "displayName": "ViitorCloud Unity Packages",
+    "description": "Unity Helper Package",
+    "unity": "2021.3",
+    "author": {
+        "name": "Viitor Cloud",
+        "email": "chitrang.patel@viitor.cloud",
+        "url": "https://viitorcloud.com/"
+    }
+}
